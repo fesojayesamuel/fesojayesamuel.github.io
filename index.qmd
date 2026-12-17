@@ -1,0 +1,12 @@
+---
+title: "Samuel Olufeso"
+subtitle: "PhD Candidate in Global Studies, University of Massachusetts Lowell"
+---
+
+Samuel Olufeso is a PhD candidate in Global Studies at the University of Massachusetts Lowell who studies how authoritarian and hybrid regimes control dissent in a digital age. The dissertation, *Digital Repression by Design*, asks how governments choose among digital tools when protest is coordinated online. Cost shapes the choice: internet shutdowns, expensive on each use, track violent mobilization, while cheap and deniable disinformation follows nearly every form of protest. Surveillance suppresses protest mainly in electoral autocracies, where citizens react to what they believe the state can see. On the supply side, Chinese digital infrastructure builds repressive capacity within the states that adopt it, tying domestic control to geopolitical competition. The dissertation defense is expected in spring 2027.
+
+Another line of work examines public opinion and political institutions in Africa, from Afrobarometer evidence on democratic commitment and tolerance of military rule to an original dataset coded from Commonwealth election observer reports. Samuel also teaches World History Since 1500 as instructor of record and writes public commentary on African politics.
+
+**Research interests:** digital repression, authoritarian politics, information environments and protest, technology and geopolitics, African politics, public opinion
+
+[Research](research.qmd){.btn .btn-outline-primary} [Blog](blog.qmd){.btn .btn-outline-primary} [Op-eds](op-eds.qmd){.btn .btn-outline-primary} [CV](cv.qmd){.btn .btn-outline-primary}

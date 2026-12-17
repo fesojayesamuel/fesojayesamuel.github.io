@@ -1,0 +1,47 @@
+---
+title: "Template: A Post with R Code"
+date: "2026-12-16"
+categories: [R, methods]
+description: "A starting point for posts that show R code and output."
+draft: true
+---
+
+Copy the folder `posts/r-template`, rename it, and replace the text and code below with your own. Change `draft: true` to `draft: false` in the header when the post is ready to appear on the site.
+
+The data below are simulated for illustration only.
+
+## Building a Panel
+
+```{r}
+#| message: false
+library(ggplot2)
+
+set.seed(2026)
+panel <- expand.grid(country = paste("Country", 1:20), year = 2000:2023)
+panel$protest <- rpois(nrow(panel), lambda = 3)
+panel$repression <- 0.4 * panel$protest + 0.05 * (panel$year - 2000) + rnorm(nrow(panel))
+
+head(panel)
+```
+
+## Plotting a Trend
+
+```{r}
+#| fig-cap: "Average repression score by year (simulated data)"
+trend <- aggregate(repression ~ year, data = panel, FUN = mean)
+
+ggplot(trend, aes(x = year, y = repression)) +
+  geom_line(color = "#1f3a5f", linewidth = 1) +
+  geom_point(color = "#1f3a5f") +
+  labs(x = "Year", y = "Mean repression score") +
+  theme_minimal()
+```
+
+## Fitting a Two-Way Fixed Effects Model
+
+```{r}
+model <- lm(repression ~ protest + factor(country) + factor(year), data = panel)
+summary(model)$coefficients["protest", ]
+```
+
+Each code block runs when the site is rendered, and the output appears below it. To show code without running it, add `#| eval: false` as the first line inside the block.

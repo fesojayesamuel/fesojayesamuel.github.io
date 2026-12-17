@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Samuel Olufeso"
+  description: "Political scientist studying digital repression and authoritarian politics."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: blog.qmd
+        text: Blog
+      - href: op-eds.qmd
+        text: Op-eds
+      - href: code.qmd
+        text: Code
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: envelope
+        href: mailto:samuel_olufeso@uml.edu
+      - icon: linkedin
+        href: https://www.linkedin.com/in/samuel-olufeso-102987208/
+  page-footer:
+    center: "© 2026 Samuel Olufeso"
+
+execute:
+  freeze: auto
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: false

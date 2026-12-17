@@ -1,0 +1,5 @@
+/* Navy accent for links and headings */
+a { color: #1f3a5f; }
+h1, h2, h3 { color: #1f3a5f; }
+.navbar { background-color: #1f3a5f !important; }
+.navbar .navbar-brand, .navbar .nav-link { color: #ffffff !important; }

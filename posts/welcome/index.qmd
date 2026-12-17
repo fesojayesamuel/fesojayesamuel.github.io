@@ -1,0 +1,10 @@
+---
+title: "Welcome"
+date: "2026-12-16"
+categories: [news]
+description: "A first post introducing the site."
+---
+
+Welcome to the site. Posts here will cover digital repression, African politics, and democracy, along with links to published commentary.
+
+[Replace the text of the post with your own first entry.]

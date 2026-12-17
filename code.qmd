@@ -1,0 +1,19 @@
+---
+title: "Code"
+---
+
+## Replication Materials
+
+Replication code for each paper is posted here after the paper is accepted for publication.
+
+- **Protest Type and Differential Deployment of Digital Repression.** Available upon publication.
+- **Seeing Protest Before It Happens.** Available upon publication.
+- **Copy, Paste, Control.** Available upon publication.
+
+## R Tutorials and Methods Notes
+
+Posts that walk through data work and analysis in R appear on the [Blog under the R category](blog.qmd#category=R).
+
+## GitHub
+
+Code repositories: [github.com/your-username](https://github.com/)

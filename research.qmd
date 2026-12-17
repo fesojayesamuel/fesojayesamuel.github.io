@@ -1,0 +1,27 @@
+---
+title: "Research"
+---
+
+## Dissertation
+
+**Digital Repression by Design: Calibration, Anticipation, and Diffusion in Protest Governance**
+
+The dissertation asks how governments choose among digital tools when protest is coordinated online. Three papers address the question, moving from how states deploy repression to where their capacity comes from.
+
+**Protest Type and Differential Deployment of Digital Repression.** Drawing on V-Dem panel data for 164 countries from 2000 to 2023, the paper finds that marginal cost shapes which tools governments use. Internet shutdowns, costly on each use, are associated with violent mobilization, while disinformation, cheap and deniable, is associated with nearly every form of protest.
+
+**Seeing Protest Before It Happens.** Developing a theory of anticipatory repression, the paper finds that the suppressive association between social media monitoring and protest appears in electoral autocracies alone, not in the cross-national average. Case comparisons of China, Nigeria, and the United States suggest that citizens respond to what they believe the state can see rather than to what it collects.
+
+**Copy, Paste, Control.** Turning to supply, the paper finds that cumulative Chinese digital infrastructure corresponds to greater repression capacity within countries. The market a vendor would enter, not the equipment already installed, separates states that diversify suppliers from those that do not.
+
+## Other Working Papers
+
+- **Democrats and the Barracks.** Afrobarometer evidence on support for democracy and attitudes toward military rule.
+- **Commonwealth election observers.** An original dataset coded from observer mission reports.
+- **Answering the Street.** Pro-government countermobilization after opposition protest.
+
+## Presentations
+
+- “How Protest Type Shapes the Logic of Digital Repression.” Southern Political Science Association Summer Virtual Conference, Summer 2026.
+- “Strategic Silencing: Disinformation, Surveillance, and Shutdowns in the Politics of Protest Deterrence.” New England Political Science Association Conference, Burlington, Vermont, Spring 2026.
+- “Resilience in the Face of Erosion: Civil Society’s Role in Countering Democratic Backsliding in Nigeria.” African Day Conference, Boston, MA, Spring 2024.

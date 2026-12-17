@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "World History Since 1500, University of Massachusetts, two terms (about 33 students per term)\nThe course follows the making of the modern world through empires, revolutions, colonialism, and global war, with units on Latin America, South and Southeast Asia under colonial rule, and both world wars. Samuel designed all lectures, quizzes, and assessments, and a faculty peer observation reviewed the teaching positively."
+  },
+  {
+    "objectID": "teaching.html#instructor-of-record",
+    "href": "teaching.html#instructor-of-record",
+    "title": "Teaching",
+    "section": "",
+    "text": "World History Since 1500, University of Massachusetts, two terms (about 33 students per term)\nThe course follows the making of the modern world through empires, revolutions, colonialism, and global war, with units on Latin America, South and Southeast Asia under colonial rule, and both world wars. Samuel designed all lectures, quizzes, and assessments, and a faculty peer observation reviewed the teaching positively."
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant",
+    "href": "teaching.html#teaching-assistant",
+    "title": "Teaching",
+    "section": "Teaching Assistant",
+    "text": "Teaching Assistant\nCourses across the Departments of History, Philosophy, and Political Science:\n\nWorld Civilization to 1500\nU.S. History I and II\nIntroduction to Philosophy\nModel United Nations\n\nAs a teaching assistant, Samuel taught full course units, held independent office hours, and co-designed exams with supervising faculty. For Model United Nations, Samuel joined the course professor in taking students to a Model UN Conference at the KU Leuven (Katholieke Universiteit Leuven) in Belgium in the Spring of 2023, where I joined the sessions."
+  },
+  {
+    "objectID": "teaching.html#teaching-approach",
+    "href": "teaching.html#teaching-approach",
+    "title": "Teaching",
+    "section": "Teaching Approach",
+    "text": "Teaching Approach\nSamuel teaches history through the questions that drive political science: why states build empires, how colonial rule shapes the institutions that follow, and when ordinary people choose to resist. Lectures on the world wars and on colonial rule in Latin America and Asia tie past events to current debates over sovereignty and protest, so students come to see history as the backstory to the news. Regular quizzes keep students working with the material, and simulations such as Model United Nations give them practice arguing from perspectives other than their own."
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "Welcome to the site. Posts here will cover digital repression, African politics, and democracy, along with links to published commentary.\n[Replace the text of the post with your own first entry.]"
+  },
+  {
+    "objectID": "op-eds.html",
+    "href": "op-eds.html",
+    "title": "Op-eds",
+    "section": "",
+    "text": "Commentary published in outside outlets. Each title links to the original article.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nDate\nTitle\nOutlet\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download CV (PDF)\nTo update the CV, replace the file cv.pdf in the website folder with the latest version and publish again."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Posts on digital repression, authoritarian politics, and African politics.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome\n\n\n\nnews\n\n\n\nA first post introducing the site.\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "code.html",
+    "href": "code.html",
+    "title": "Code",
+    "section": "",
+    "text": "Replication code for each paper is posted here after the paper is accepted for publication.\n\nProtest Type and Differential Deployment of Digital Repression. Available upon publication.\nSeeing Protest Before It Happens. Available upon publication.\nCopy, Paste, Control. Available upon publication."
+  },
+  {
+    "objectID": "code.html#replication-materials",
+    "href": "code.html#replication-materials",
+    "title": "Code",
+    "section": "",
+    "text": "Replication code for each paper is posted here after the paper is accepted for publication.\n\nProtest Type and Differential Deployment of Digital Repression. Available upon publication.\nSeeing Protest Before It Happens. Available upon publication.\nCopy, Paste, Control. Available upon publication."
+  },
+  {
+    "objectID": "code.html#r-tutorials-and-methods-notes",
+    "href": "code.html#r-tutorials-and-methods-notes",
+    "title": "Code",
+    "section": "R Tutorials and Methods Notes",
+    "text": "R Tutorials and Methods Notes\nPosts that walk through data work and analysis in R appear on the Blog under the R category."
+  },
+  {
+    "objectID": "code.html#github",
+    "href": "code.html#github",
+    "title": "Code",
+    "section": "GitHub",
+    "text": "GitHub\nCode repositories: github.com/your-username"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Samuel Olufeso",
+    "section": "",
+    "text": "Samuel Olufeso is a PhD candidate in Global Studies at the University of Massachusetts Lowell who studies how authoritarian and hybrid regimes control dissent in a digital age. The dissertation, Digital Repression by Design, asks how governments choose among digital tools when protest is coordinated online. Cost shapes the choice: internet shutdowns, expensive on each use, track violent mobilization, while cheap and deniable disinformation follows nearly every form of protest. Surveillance suppresses protest mainly in electoral autocracies, where citizens react to what they believe the state can see. On the supply side, Chinese digital infrastructure builds repressive capacity within the states that adopt it, tying domestic control to geopolitical competition. The dissertation defense is expected in spring 2027.\nAnother line of work examines public opinion and political institutions in Africa, from Afrobarometer evidence on democratic commitment and tolerance of military rule to an original dataset coded from Commonwealth election observer reports. Samuel also teaches World History Since 1500 as instructor of record and writes public commentary on African politics.\nResearch interests: digital repression, authoritarian politics, information environments and protest, technology and geopolitics, African politics, public opinion\nResearch Blog Op-eds CV"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Digital Repression by Design: Calibration, Anticipation, and Diffusion in Protest Governance\nThe dissertation asks how governments choose among digital tools when protest is coordinated online. Three papers address the question, moving from how states deploy repression to where their capacity comes from.\nProtest Type and Differential Deployment of Digital Repression. Drawing on V-Dem panel data for 164 countries from 2000 to 2023, the paper finds that marginal cost shapes which tools governments use. Internet shutdowns, costly on each use, are associated with violent mobilization, while disinformation, cheap and deniable, is associated with nearly every form of protest.\nSeeing Protest Before It Happens. Developing a theory of anticipatory repression, the paper finds that the suppressive association between social media monitoring and protest appears in electoral autocracies alone, not in the cross-national average. Case comparisons of China, Nigeria, and the United States suggest that citizens respond to what they believe the state can see rather than to what it collects.\nCopy, Paste, Control. Turning to supply, the paper finds that cumulative Chinese digital infrastructure corresponds to greater repression capacity within countries. The market a vendor would enter, not the equipment already installed, separates states that diversify suppliers from those that do not."
+  },
+  {
+    "objectID": "research.html#dissertation",
+    "href": "research.html#dissertation",
+    "title": "Research",
+    "section": "",
+    "text": "Digital Repression by Design: Calibration, Anticipation, and Diffusion in Protest Governance\nThe dissertation asks how governments choose among digital tools when protest is coordinated online. Three papers address the question, moving from how states deploy repression to where their capacity comes from.\nProtest Type and Differential Deployment of Digital Repression. Drawing on V-Dem panel data for 164 countries from 2000 to 2023, the paper finds that marginal cost shapes which tools governments use. Internet shutdowns, costly on each use, are associated with violent mobilization, while disinformation, cheap and deniable, is associated with nearly every form of protest.\nSeeing Protest Before It Happens. Developing a theory of anticipatory repression, the paper finds that the suppressive association between social media monitoring and protest appears in electoral autocracies alone, not in the cross-national average. Case comparisons of China, Nigeria, and the United States suggest that citizens respond to what they believe the state can see rather than to what it collects.\nCopy, Paste, Control. Turning to supply, the paper finds that cumulative Chinese digital infrastructure corresponds to greater repression capacity within countries. The market a vendor would enter, not the equipment already installed, separates states that diversify suppliers from those that do not."
+  },
+  {
+    "objectID": "research.html#other-working-papers",
+    "href": "research.html#other-working-papers",
+    "title": "Research",
+    "section": "Other Working Papers",
+    "text": "Other Working Papers\n\nDemocrats and the Barracks. Afrobarometer evidence on support for democracy and attitudes toward military rule.\nCommonwealth election observers. An original dataset coded from observer mission reports.\nAnswering the Street. Pro-government countermobilization after opposition protest."
+  },
+  {
+    "objectID": "research.html#presentations",
+    "href": "research.html#presentations",
+    "title": "Research",
+    "section": "Presentations",
+    "text": "Presentations\n\n“How Protest Type Shapes the Logic of Digital Repression.” Southern Political Science Association Summer Virtual Conference, Summer 2026.\n“Strategic Silencing: Disinformation, Surveillance, and Shutdowns in the Politics of Protest Deterrence.” New England Political Science Association Conference, Burlington, Vermont, Spring 2026.\n“Resilience in the Face of Erosion: Civil Society’s Role in Countering Democratic Backsliding in Nigeria.” African Day Conference, Boston, MA, Spring 2024."
+  }
+]

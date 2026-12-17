@@ -1,0 +1,12 @@
+---
+title: "Op-eds"
+listing:
+  contents: op-eds.yml
+  sort: "date desc"
+  type: table
+  fields: [date, title, outlet]
+  field-display-names:
+    outlet: "Outlet"
+---
+
+Commentary published in outside outlets. Each title links to the original article.

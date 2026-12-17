@@ -1,0 +1,7 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download CV (PDF)](cv.pdf){.btn .btn-primary}
+
+To update the CV, replace the file `cv.pdf` in the website folder with the latest version and publish again.

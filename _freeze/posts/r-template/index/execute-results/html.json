@@ -1,0 +1,17 @@
+{
+  "hash": "25c247c3e4195eeec32d9db74ba2d5c1",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Template: A Post with R Code\"\ndate: \"2026-12-16\"\ncategories: [R, methods]\ndescription: \"A starting point for posts that show R code and output.\"\ndraft: true\n---\n\nCopy the folder `posts/r-template`, rename it, and replace the text and code below with your own. Change `draft: true` to `draft: false` in the header when the post is ready to appear on the site.\n\nThe data below are simulated for illustration only.\n\n## Building a Panel\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(ggplot2)\n```\n\n::: {.cell-output .cell-output-stderr}\n\n```\nWarning: package 'ggplot2' was built under R version 4.5.3\n```\n\n\n:::\n\n```{.r .cell-code}\nset.seed(2026)\npanel <- expand.grid(country = paste(\"Country\", 1:20), year = 2000:2023)\npanel$protest <- rpois(nrow(panel), lambda = 3)\npanel$repression <- 0.4 * panel$protest + 0.05 * (panel$year - 2000) + rnorm(nrow(panel))\n\nhead(panel)\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n    country year protest repression\n1 Country 1 2000       4  1.8632450\n2 Country 2 2000       3  1.3104212\n3 Country 3 2000       1  1.5957636\n4 Country 4 2000       2  1.5333095\n5 Country 5 2000       3  1.1954883\n6 Country 6 2000       0 -0.0212155\n```\n\n\n:::\n:::\n\n\n## Plotting a Trend\n\n\n::: {.cell}\n\n```{.r .cell-code}\ntrend <- aggregate(repression ~ year, data = panel, FUN = mean)\n\nggplot(trend, aes(x = year, y = repression)) +\n  geom_line(color = \"#1f3a5f\", linewidth = 1) +\n  geom_point(color = \"#1f3a5f\") +\n  labs(x = \"Year\", y = \"Mean repression score\") +\n  theme_minimal()\n```\n\n::: {.cell-output-display}\n![Average repression score by year (simulated data)](index_files/figure-html/unnamed-chunk-2-1.png){width=672}\n:::\n:::\n\n\n## Fitting a Two-Way Fixed Effects Model\n\n\n::: {.cell}\n\n```{.r .cell-code}\nmodel <- lm(repression ~ protest + factor(country) + factor(year), data = panel)\nsummary(model)$coefficients[\"protest\", ]\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n    Estimate   Std. Error      t value     Pr(>|t|) \n3.856284e-01 2.924171e-02 1.318761e+01 1.179239e-33 \n```\n\n\n:::\n:::\n\n\nEach code block runs when the site is rendered, and the output appears below it. To show code without running it, add `#| eval: false` as the first line inside the block.\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
