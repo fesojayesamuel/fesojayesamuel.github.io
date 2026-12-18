@@ -1,9 +1,12 @@
 project:
   type: website
   output-dir: docs
-
+  resources:
+      - CNAME
+  
 website:
   title: "Samuel Olufeso"
+  site-url: "samuelolufeso.com"
   description: "Political scientist studying digital repression and authoritarian politics."
   navbar:
     left:

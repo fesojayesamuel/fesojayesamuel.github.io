@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Samuel Olufeso</title>
+<link>samuelolufeso.com/blog.html</link>
+<atom:link href="samuelolufeso.com/blog.xml" rel="self" type="application/rss+xml"/>
+<description>Political scientist studying digital repression and authoritarian politics.</description>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Wed, 16 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome</title>
+  <link>samuelolufeso.com/posts/welcome/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Welcome to the site. Posts here will cover digital repression, African politics, and democracy, along with links to published commentary.</p>
+<p>[Replace the text of the post with your own first entry.]</p>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <guid>samuelolufeso.com/posts/welcome/</guid>
+  <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
