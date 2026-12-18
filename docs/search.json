@@ -35,25 +35,18 @@
     "text": "Welcome to the site. Posts here will cover digital repression, African politics, and democracy, along with links to published commentary.\n[Replace the text of the post with your own first entry.]"
   },
   {
-    "objectID": "op-eds.html",
-    "href": "op-eds.html",
-    "title": "Op-eds",
+    "objectID": "posts/kenya-2027-shutdowns/index.html",
+    "href": "posts/kenya-2027-shutdowns/index.html",
+    "title": "Kenya’s 2027 Election and the Changing Shape of Internet Shutdowns",
     "section": "",
-    "text": "Commentary published in outside outlets. Each title links to the original article.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nDate\nTitle\nOutlet\n\n\n\n\n\nNo matching items"
+    "text": "Kenyans go to the polls on 10 August 2027, less than two years after two neighbors voted under internet restrictions. On 29 October 2025, Tanzania switched off the internet nationwide as voting began and kept it off for five days and six hours. Paradigm Initiative puts the cost at no less than $72 million, on top of a block on X that had been in place since May. Around its January 2026 vote, Uganda cut internet access and blocked social media platforms. Kenya’s election will show whether the pattern crosses one more border.\nKenya has its own record. Access Now and the #KeepItOn coalition list it among the 15 African countries that disrupted connectivity in 2025, with three shutdowns that year, some of them during protests. By Top10VPN’s count, those disruptions lasted about 24 hours in total and cost around $3.4 million. The cuts touched some 23.4 million internet users. In 2024, authorities shut down the internet amid protests, and the outage spilled over into Burundi and Rwanda. Telegram has been blocked during national secondary school exams three years running. None of these came during an election, but Kenyan authorities have ordered shutdowns repeatedly.\nThe form of shutdowns is shifting too. Researchers with the African Digital Rights Network point out that partial cuts can target particular provinces or websites while the rest of a country stays online. Platform blocks hit a record 94 in 40 countries worldwide in 2025, and Facebook and WhatsApp were blocked most often. For Kenya, the larger risk may lie short of a full blackout. Blocking one messaging app, or cutting mobile service in a single region, would draw less attention than a national outage. Either could still slow the news from polling stations to observers and the public.\nGovernments tend to present such cuts as a security response to protest or unrest. The research gives that claim little support. Jan Rydzak, Moses Karanja and Nicholas Opiyo studied shutdowns in several African countries between 2017 and mid-2019 and found that protests already under way often gained momentum or carried on once the internet went down. Activists used VPNs and diaspora networks to stay connected. The authors judged the effectiveness of shutdowns “questionable at best.” The economic damage is clearer. Top10VPN put the global cost of deliberate shutdowns at $19.7 billion in 2025, and Amged Shwehdy of the UN Economic Commission for Africa notes that blackouts paralyze mobile money and cut off millions of small and informal businesses.\nAfrican institutions have started to push back. In March 2024, the African Commission on Human and Peoples’ Rights adopted Resolution 580, which calls on states to keep the internet open before, during and after elections. Eight months later, the Collaboration on International ICT Policy for East and Southern Africa found that the resolution had yet to gain traction. When Tanzania went dark, the Commission reminded its government of that commitment, and in March 2026 it revisited the issue in a resolution on that year’s polls. In West Africa, the ECOWAS Court of Justice has ruled against shutdowns in Togo and Senegal, though its reach does not extend to Kenya.\nKenyan groups have turned to national courts. The Bloggers Association of Kenya and its partners have challenged four internet shutdowns before the Kenya High Court. Outside the courtroom, election observers have begun to take note. According to Access Now, observers for the first time explicitly linked shutdowns to the problems of election monitoring when they judged Tanzania’s 2025 vote flawed and undemocratic.\nSeveral options remain open before August. Kenya’s Independent Electoral and Boundaries Commission could explain ahead of time how results would be sent and checked if connectivity failed in parts of the country. Observer missions, including those of the African Union and the East African Community, could treat connectivity and platform access as part of their assessments from the pre-election period onward. Mobile operators and platforms could publish any government requests to restrict services in the weeks around the vote. Kenyan courts, with shutdown cases already on their docket, could clarify the legal limits on such orders well before polling day.\nKenya may well avoid a nationwide shutdown. Narrower cuts and platform blocks, which now make up much of the practice, are harder to rule out, and observers who watch only for a blackout may miss them."
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Samuel Olufeso",
     "section": "",
-    "text": "Download CV (PDF)\nTo update the CV, replace the file cv.pdf in the website folder with the latest version and publish again."
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Posts on digital repression, authoritarian politics, and African politics.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome\n\n\n\nnews\n\n\n\nA first post introducing the site.\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Samuel Olufeso is a PhD candidate in Global Studies at the University of Massachusetts Lowell who studies how authoritarian and hybrid regimes control dissent in a digital age. The dissertation, Digital Repression by Design, asks how governments choose among digital tools when protest is coordinated online. Cost shapes the choice: internet shutdowns, expensive on each use, track violent mobilization, while cheap and deniable disinformation follows nearly every form of protest. Surveillance suppresses protest mainly in electoral autocracies, where citizens react to what they believe the state can see. On the supply side, Chinese digital infrastructure builds repressive capacity within the states that adopt it, tying domestic control to geopolitical competition. The dissertation defense is expected in spring 2027.\nAnother line of work examines public opinion and political institutions in Africa, from Afrobarometer evidence on democratic commitment and tolerance of military rule to an original dataset coded from Commonwealth election observer reports. Samuel also teaches World History Since 1500 as instructor of record and writes public commentary on African politics.\nResearch interests: digital repression, authoritarian politics, information environments and protest, technology and geopolitics, African politics, public opinion\nResearch Blog Op-eds CV"
   },
   {
     "objectID": "code.html",
@@ -84,11 +77,25 @@
     "text": "GitHub\nCode repositories: github.com/your-username"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Samuel Olufeso",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "Samuel Olufeso is a PhD candidate in Global Studies at the University of Massachusetts Lowell who studies how authoritarian and hybrid regimes control dissent in a digital age. The dissertation, Digital Repression by Design, asks how governments choose among digital tools when protest is coordinated online. Cost shapes the choice: internet shutdowns, expensive on each use, track violent mobilization, while cheap and deniable disinformation follows nearly every form of protest. Surveillance suppresses protest mainly in electoral autocracies, where citizens react to what they believe the state can see. On the supply side, Chinese digital infrastructure builds repressive capacity within the states that adopt it, tying domestic control to geopolitical competition. The dissertation defense is expected in spring 2027.\nAnother line of work examines public opinion and political institutions in Africa, from Afrobarometer evidence on democratic commitment and tolerance of military rule to an original dataset coded from Commonwealth election observer reports. Samuel also teaches World History Since 1500 as instructor of record and writes public commentary on African politics.\nResearch interests: digital repression, authoritarian politics, information environments and protest, technology and geopolitics, African politics, public opinion\nResearch Blog Op-eds CV"
+    "text": "Posts on digital repression, authoritarian politics, and African politics.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nKenya’s 2027 Election and the Changing Shape of Internet Shutdowns\n\n\n\nKenya\n\nelections\n\ninternet shutdowns\n\ndigital repression\n\n\n\nTanzania and Uganda voted under internet restrictions. Kenya’s August 2027 election will test whether the pattern spreads, and the bigger risk may be partial cuts and platform blocks rather than a full blackout.\n\n\n\n\n\nDec 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome\n\n\n\nnews\n\n\n\nA first post introducing the site.\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download CV (PDF)\nTo update the CV, replace the file cv.pdf in the website folder with the latest version and publish again."
+  },
+  {
+    "objectID": "op-eds.html",
+    "href": "op-eds.html",
+    "title": "Op-eds",
+    "section": "",
+    "text": "Commentary published in outside outlets. Each title links to the original article.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nDate\nTitle\nOutlet\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "research.html",
