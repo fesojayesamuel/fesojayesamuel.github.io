@@ -1,13 +1,14 @@
 [
   {
+    "listing": "/op-eds.html",
+    "items": []
+  },
+  {
     "listing": "/blog.html",
     "items": [
+      "/posts/courts-vs-shutdowns/index.html",
       "/posts/kenya-2027-shutdowns/index.html",
       "/posts/welcome/index.html"
     ]
-  },
-  {
-    "listing": "/op-eds.html",
-    "items": []
   }
 ]

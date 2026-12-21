@@ -10,7 +10,37 @@
 <atom:link href="samuelolufeso.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Political scientist studying digital repression and authoritarian politics.</description>
 <generator>quarto-1.10.19</generator>
-<lastBuildDate>Fri, 18 Dec 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Courts Keep Ruling Against Internet Shutdowns. Governments Keep Switching Off</title>
+  <dc:creator>Samuel Olufeso</dc:creator>
+  <link>samuelolufeso.com/posts/courts-vs-shutdowns/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>In 2020, the ECOWAS Court of Justice <a href="https://cipesa.org/2025/06/will-the-ecowas-judgment-on-senegal-redefine-digital-rights-in-francophone-africa/">ruled</a> that Togo had broken the law by cutting the internet during anti-government protests, and it ordered the government to pay. Five years later, Togo did it again. Protests broke out on 26 June 2025 against a new constitution, and the crackdown that followed reportedly left seven people dead. Officials <a href="https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf">blocked</a> Facebook, Telegram, Signal, YouTube and DuckDuckGo, some for as long as three months. From 1 July to 5 September, they also slowed the internet every day from 9 a.m. to midnight, making it close to useless during waking hours.</p>
+<p>Togo is not an outlier. African courts have built a clear body of law against shutdowns, and the ECOWAS Court alone has heard <a href="https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf">four shutdown-related cases</a> since 2020. Shutdowns keep spreading anyway. Access Now and the #KeepItOn coalition <a href="https://www.accessnow.org/press-release/resilience-and-resistance-internet-shutdowns-in-africa-in-2025/">counted 30 shutdowns in 15 African countries</a> in 2025. Nigeria made that list, even though the ECOWAS Court <a href="https://www.accessnow.org/ecowas-court-nigeria-unlawful-twitter-ban/">ruled its Twitter ban unlawful</a> in July 2022 and ordered it not to repeat the move. Parts of Zamfara State went on to <a href="https://www.accessnow.org/press-release/keepiton-authorities-in-nigeria-must-reconnect-people-in-zamfara-north-now/">lose mobile internet for months</a> in 2025.</p>
+<p>The rulings themselves are strong. In May 2025, the same court <a href="https://globalfreedomofexpression.columbia.edu/cases/asutic-v-senegal/">found</a> that Senegal broke the law with shutdowns in June and July 2023, imposed during protests after the conviction of opposition leader Ousmane Sonko. Internet access, the judges held, forms part of freedom of expression. Any restriction therefore needs a clear legal basis and a legitimate aim, and it must be necessary and proportionate. Senegal fell short on every count.</p>
+<p>The government had cited the need to curb “hateful and subversive messages.” The court found that no Senegalese law authorized a shutdown. The constitution and the 2008 law on the information society set only general grounds for limiting speech, not specific powers to cut the network. The telecommunications provision the government relied on, the court added, only let providers manage network traffic. Officials produced no evidence of specific harmful messages, and the judges pointed out that such posts could have been removed with providers’ help and their authors prosecuted. In the court’s words, a generic shutdown “could not be a necessary or a proportionate response.”</p>
+<p>Enforcement is where the system stalls. Courts cannot switch a network back on; they rely on governments to comply. The remedies are small. The court ordered Senegal to pay 250,000 CFA francs, about $444, each to the digital rights association ASUTIC and to the IT consultant Ndiaga Gueye, plus the same again to Gueye for the harm to his work. Sums that size will not deter a government in a crisis. Structural orders fare little better. The ECOWAS Court <a href="https://monitor.civicus.org/explore/ecowas-court-justice-orders-nigeria-amend-restrictive-cybercrime-act/">told Nigeria</a> in 2022 to amend or repeal its Cybercrimes Act. Four years on, SERAP and Nigerian editors are <a href="https://saharareporters.com/2026/12/10/serap-nigerian-editors-demand-end-arrests-journalists-repeal-cybercrime-law">still pressing lawmakers</a> to scrap its vague provisions.</p>
+<p>The court’s reach is shrinking, too. Mali, Niger and Burkina Faso <a href="https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf">left ECOWAS</a> in January 2025, taking their citizens out of its jurisdiction. Beyond West Africa, the main regional standard is political rather than judicial. The African Commission on Human and Peoples’ Rights adopted <a href="https://achpr.au.int/index.php/sw/node/3959">Resolution 580</a> in March 2024, urging states to keep the internet open around elections. Eight months later, the Collaboration on International ICT Policy for East and Southern Africa <a href="https://cipesa.org/2024/11/achpr-81st-ordinary-session-cipesa-and-partners-host-dialogue-on-advocacy-against-internet-shutdowns/">found</a> that the resolution had yet to gain traction. National courts are slowly stepping in. Zimbabwe’s High Court <a href="https://ijoc.org/index.php/ijoc/article/download/12770/3185">declared a shutdown illegal</a> as early as 2019. In Kenya, the Bloggers Association of Kenya and its partners have <a href="https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf">taken four shutdowns</a> to the High Court, and Tanzanian rights groups have sued over the October 2025 election blackout.</p>
+<p>The gap between judgment and practice can be closed. The ECOWAS Commission could keep a public record of how each state has responded to the court’s rulings and put noncompliance on the agenda at heads-of-state summits. The court could pair damages with structural orders that carry deadlines, such as publishing every shutdown order or repealing a named provision.</p>
+<p>Timing matters as much as substance. Lawyers could seek urgent interim measures while a shutdown is still running instead of winning a judgment years later, and national courts could fast-track these cases so that rulings land while they still count. Donors could fund strategic litigation, now that civil society faces <a href="https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf">funding cuts</a> that Access Now calls catastrophic. The African Commission could also ask states to report on how they apply Resolution 580, extending the same pressure beyond West Africa.</p>
+<p>African courts have done their part. Togo’s return to shutdowns shows what happens when nobody follows up. Rulings will only bind governments if regional bodies treat compliance as a political duty rather than a legal afterthought. Until then, people in Togo and Nigeria will keep winning in court and losing online.</p>
+
+
+
+ ]]></description>
+  <category>internet shutdowns</category>
+  <category>courts</category>
+  <category>ECOWAS</category>
+  <category>digital rights</category>
+  <category>West Africa</category>
+  <guid>samuelolufeso.com/posts/courts-vs-shutdowns/</guid>
+  <pubDate>Mon, 21 Dec 2026 05:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Kenya’s 2027 Election and the Changing Shape of Internet Shutdowns</title>
   <dc:creator>Samuel Olufeso</dc:creator>
@@ -41,6 +71,7 @@
 </item>
 <item>
   <title>Welcome</title>
+  <dc:creator>Samuel Olufeso</dc:creator>
   <link>samuelolufeso.com/posts/welcome/</link>
   <description><![CDATA[ 
 
